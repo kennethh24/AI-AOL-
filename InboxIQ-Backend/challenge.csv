@@ -1,0 +1,19 @@
+sender,subject,body,urgency
+Admissions,One missing page,"You have until 16:00 today to send page two, otherwise we must reject the packet.",High
+Group lead,Where are you?,The panel is seated and we cannot start without you. Join us now.,High
+Academic office,Correction,"Our earlier notice said next month. In fact, the appeal window shuts in 40 minutes.",High
+Travel desk,Seat release,At 14:00 today we give your place to someone else if we have not heard back.,High
+Instructor,One last edit,"I know you are busy, but the printer collects the poster in an hour. Send the corrected version before then.",High
+Placement office,Interview offer,Kindly acknowledge by close of business today to retain your spot.,High
+Lab supervisor,Hardware request,"No rush today. By next Wednesday, please tell us which kit you prefer.",Medium
+Faculty,Revised due date,You no longer have to submit tonight. Please send your revisions next week.,Medium
+Student union,Club photo,"Find a photographer for the graduation ceremony next month and tell us your choice next Friday.",Medium
+Mentor,Practice plan,Work through the exercises over the next ten days and tell me where you got stuck.,Medium
+Teaching staff,Oral examination,You have until next Monday to pick either the morning or the evening session.,Medium
+Accounts,Reimbursement,"This is required, but there is no immediate deadline. File the receipts within two weeks.",Medium
+Bookstore,Final notice,Your exclusive voucher expires tonight. Order any textbook to get one free.,Low
+Program office,Submission error,Ignore our automatic reminder to upload your report today. We found it.,Low
+Admin,Please disregard,The urgent request for bank details was a mistake. Do not reply.,Low
+Lecturer,Project defense,You can skip the meeting this afternoon. Your grade has already been recorded.,Low
+Student news,Last chance to register tonight,Registration is optional for the movie screening. All students are welcome.,Low
+Housing,Everything is sorted,"There was an issue with your payment, but we fixed it. No action needed.",Low

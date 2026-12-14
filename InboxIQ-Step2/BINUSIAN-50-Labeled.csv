@@ -1,0 +1,51 @@
+﻿sender,subject,body,urgency,language
+Layanan Akademik,Perubahan ruang UAS Kalkulus,"Ujian Anda dimulai 30 menit lagi. Harap langsung menuju ruang 603 di Kampus Anggrek, bukan ruang 401 seperti pada kartu ujian.",High,id
+Koordinator Praktikum,Berkas praktikum tidak terbaca,Berkas yang Anda unggah kosong. Kirim ulang kode sumber sebelum pukul 17.00 hari ini agar dapat dinilai.,High,id
+Tim Beasiswa,Surat rekomendasi belum lengkap,Kami belum menerima halaman kedua surat rekomendasi Anda. Lengkapi berkas paling lambat siang ini agar permohonan tetap diproses.,High,id
+Layanan Keuangan,Batas pembayaran cicilan,Cicilan terakhir jatuh tempo hari ini. Mohon selesaikan pembayaran melalui kanal resmi sebelum pukul 20.00 agar registrasi tidak tertunda.,High,id
+Panitia Wisuda,Koreksi nama pada ijazah,Nama pada formulir Anda berbeda dari dokumen pendukung. Mohon konfirmasi ejaan yang benar dalam dua jam sebelum daftar dikirim ke percetakan.,High,id
+Perpustakaan Anggrek,Peminjaman ruang diskusi,Ruang kelompok Anda sudah siap. Silakan lapor ke meja layanan dalam sepuluh menit atau ruangan akan diberikan kepada kelompok berikutnya.,High,id
+Dosen Pembimbing,Persetujuan proposal hari ini,Saya akan menutup daftar bimbingan sore ini. Tolong kirim halaman pengesahan yang sudah direvisi sebelum jam tiga.,High,id
+Enrichment Program,Internship placement on hold,Your supervisor has not signed the placement form. Please upload the signed copy by 4 pm today or we will have to release your placement.,High,en
+Exam Services,Two exams at the same time,Your exam schedule shows a conflict. Reply with both course codes before noon today so we can assign a replacement session.,High,en
+International Office,Exchange nomination expires today,"We need your acceptance by 5 pm Jakarta time today. After that, the host university will offer the place to another student.",High,en
+Computer Science Lab,Save your lab files now,The lab computers will restart in fifteen minutes. Save your work to your own storage immediately to avoid losing changes.,High,en
+Student Services,Replacement student card ready,Please collect your replacement card before the desk closes in one hour. You will need it for your evening exam.,High,en
+BINUSMAYA Forum,GSLC Session 9 belum tercatat,"Dear students, reply kalian di forum belum masuk. Please post jawaban sebelum jam 23.59 malam ini supaya attendance tercatat.",High,mixed
+Tim Proyek Computer Network,File Packet Tracer untuk demo,Presentasi kita mulai 20 menit lagi. Tolong share file .pkt terbaru sekarang karena laptop demo masih pakai versi lama.,High,mixed
+Asisten OOP,Main class missing,Project Java kamu belum bisa di-run. Please upload ulang folder src lengkap sebelum submission ditutup satu jam lagi.,High,mixed
+Panitia Hackathon,Check-in tim finalis,"Team captain wajib check in di lobby Syahdan dalam 15 menit. Kalau lewat, slot final dialihkan ke tim cadangan.",High,mixed
+Career Center,Interview slot sore ini,Recruiter bisa interview kamu jam empat nanti. Please confirm dalam 30 menit supaya slotnya tetap tersedia.,High,mixed
+Dosen Algoritma,Pemilihan topik presentasi,Silakan pilih satu algoritma untuk dipresentasikan dan kirim pilihan kelompok paling lambat Rabu depan.,Medium,id
+Layanan Akademik,Survei jadwal kelas pengganti,Mohon isi pilihan waktu kelas pengganti dalam tiga hari ke depan. Kami akan menggunakan hasilnya untuk menentukan jadwal.,Medium,id
+Himpunan Mahasiswa,Pendataan ukuran jaket,Tolong periksa tabel ukuran terlampir dan kabari panitia mengenai pilihanmu selambatnya minggu depan.,Medium,id
+Dosen Pembimbing Akademik,Jadwal konsultasi semester,Saya membuka sesi konsultasi untuk membahas rencana studi semester depan. Mohon kirim dua pilihan waktu untuk pekan depan.,Medium,id
+Kelompok Basis Data,Peninjauan diagram relasi,Bisa periksa hubungan antara tabel pelanggan dan transaksi? Kita bahas masukanmu saat pertemuan kelompok minggu depan.,Medium,id
+Perpustakaan Syahdan,Pengembalian buku pinjaman,Masa pinjam buku Struktur Data berakhir tujuh hari lagi. Silakan kembalikan atau ajukan perpanjangan sebelum tanggal tersebut.,Medium,id
+Koordinator Mata Kuliah,Perpanjangan pengumpulan laporan,Batas pengumpulan malam ini dibatalkan. Kalian punya waktu sampai Jumat depan untuk menyerahkan laporan yang sudah diperbaiki.,Medium,id
+BINUS Career Center,Portfolio review next week,Please send a link to your portfolio and one question for the reviewer at least two days before next Friday’s appointment.,Medium,en
+English Lecturer,Peer feedback assignment,Read your partner’s essay and leave two comments before our class next Wednesday. Focus on how the evidence supports the conclusion.,Medium,en
+International Office,Exchange course preferences,Please rank your three preferred courses within the next two weeks so we can prepare your study plan.,Medium,en
+Student Activity Unit,Volunteer shifts for orientation,Please choose a morning or afternoon shift for next month’s orientation and reply by next Monday.,Medium,en
+Research Group,Interview notes for our report,Could you summarize the main themes from your interviews when you have time this week? We will combine our notes next week.,Medium,en
+Dosen Data Structures,Persiapan lab AVL Tree,"Untuk lab minggu depan, please prepare contoh insertion yang memicu rotasi left-right dan bawa hasilnya ke kelas.",Medium,mixed
+Tim Proyek AI,Review label dataset,Bisa cek 20 email di bagian kamu dan tandai yang ambiguous? Kita review bareng waktu meeting minggu depan.,Medium,mixed
+BINUS Student Services,Update data organisasi,Mohon update daftar pengurus dan upload surat penunjukan dalam tujuh hari ke depan untuk proses verifikasi.,Medium,mixed
+Mentor Enrichment,Weekly log revisi,"Please tambahkan deskripsi task di bagian hari Selasa. Tidak perlu selesai hari ini, kita cek lagi Senin depan.",Medium,mixed
+Panitia Seminar,Pilihan konsumsi peserta,"Untuk seminar bulan depan, please isi food preference di formulir peserta sebelum Jumat depan supaya panitia bisa pesan katering.",Medium,mixed
+BINUSMAYA,Bukti pengumpulan tugas,Tugas Metode Numerik berhasil diterima pada pukul 14.32. Pesan ini merupakan bukti pengumpulan dan tidak perlu dibalas.,Low,id
+Layanan Keuangan,Pembayaran semester sudah tercatat,Pembayaran Anda telah diterima. Abaikan pengingat jatuh tempo hari ini yang terkirim sebelum pembaruan data.,Low,id
+Perpustakaan Anggrek,Koleksi buku baru bulan ini,Berikut daftar buku baru tentang kecerdasan buatan dan rekayasa perangkat lunak yang dapat dibaca di ruang koleksi.,Low,id
+Himpunan Mahasiswa,Dokumentasi malam keakraban,Foto kegiatan akhir pekan lalu sudah tersedia di album bersama. Terima kasih kepada seluruh peserta dan panitia.,Low,id
+Pengelola Kampus Syahdan,Layanan internet kembali normal,Pemeliharaan jaringan telah selesai pagi tadi. Seluruh ruang kelas sudah dapat menggunakan jaringan seperti biasa.,Low,id
+Dosen Kalkulus,Pembatalan kuis sore ini,Kuis sore ini ditiadakan. Tidak ada tugas pengganti dan materi akan dibahas kembali pada pertemuan berikutnya.,Low,id
+BINUS Alumni Relations,Alumni stories in product design,This month’s newsletter features three graduates who moved from computer science into product design.,Low,en
+Academic Services,Correction to urgent exam reminder,The exam reminder sent this morning was intended for another class. Your schedule is unchanged and no action is required.,Low,en
+Campus Bookstore,Last chance for a student discount,Save 30 percent on selected programming books until midnight tonight. This offer is optional and unrelated to course requirements.,Low,en
+Computer Science Department,Guest lecture recording,The recording of last week’s talk on cloud computing is now available for anyone who missed it. Viewing is optional.,Low,en
+Student Affairs,Volunteer hours approved,Your community service hours have been verified and added to your activity record. Keep this message for reference.,Low,en
+BINUS Career Center,Career fair highlights,Berikut recap sesi bersama recruiter minggu lalu dan beberapa tips untuk persiapan interview. Happy reading!,Low,mixed
+Tim Proyek OOP,Update bug sudah selesai,"Bug di menu rental sudah fixed. Semua test case sudah lolos, jadi kamu tidak perlu kirim ulang project malam ini.",Low,mixed
+BINUSMAYA Support,False alarm soal deadline,Please ignore notifikasi overdue tadi. Submission kamu sudah masuk tepat waktu dan tidak perlu di-upload lagi.,Low,mixed
+Klub Olahraga,Open practice badminton,Ada sesi latihan optional di akhir pekan untuk yang ingin mencoba badminton. No registration required dan tidak ada absensi.,Low,mixed
+Panitia Festival Kampus,Promo merchandise ends today,Diskon khusus BINUSIAN untuk pembelian tote bag berakhir malam ini. Free sticker selama stok masih ada.,Low,mixed

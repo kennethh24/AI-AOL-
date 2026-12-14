@@ -1,0 +1,46 @@
+language,urgency,subject,body
+en,High,Delivery problem,Our driver is outside and will leave in ten minutes unless you confirm the gate number.
+en,High,Kitchen repairs,The contractor needs your approval by noon today to keep the booking.
+en,High,Wrong artwork,Stop the print run now. We sent the wrong logo.
+en,High,Your reservation,Check in within the next hour or the room will be released.
+en,High,Payroll cutoff,Please correct your timesheet before the system locks tonight.
+en,Medium,June schedule,Can you cover a Saturday shift next month? Let me know when you have a moment.
+en,Medium,Design options,Pick a color for the brochure by next Wednesday.
+en,Medium,Updated timeline,Forget the deadline tonight. We now need your draft in two weeks.
+en,Medium,New supplier,Could you check the price list and tell us whether you agree?
+en,Medium,Photo selection,Please send your favorite pictures sometime next week.
+en,Low,Your monthly statement,Your latest account summary is ready to view.
+en,Low,Offer ends at midnight,Get a second pair of glasses for free today only.
+en,Low,Reminder withdrawn,We already received your form. Disregard the urgent reminder.
+en,Low,Book club,Here are some highlights from our last gathering.
+en,Low,Route change,The detour ended yesterday and all bus lines are back to normal.
+id,High,Perubahan lokasi,Sopir menunggu di pintu barat. Segera hubungi dia sebelum berangkat.
+id,High,Batas pemesanan,Konfirmasi jumlah peserta paling lambat sore ini agar meja tetap tersedia.
+id,High,Koreksi dokumen,Nomor pada faktur salah. Kirim perbaikannya dalam satu jam atau pembayaran tertunda.
+id,High,Persetujuan desain,Percetakan perlu jawaban sekarang supaya produksi bisa dimulai.
+id,High,Pendaftaran peserta,Lengkapi data sebelum tengah malam ini supaya tempatmu tidak hangus.
+id,Medium,Pesanan seragam,Beri tahu ukuran pilihanmu dalam beberapa hari ke depan.
+id,Medium,Anggaran acara,Bisa periksa rincian biaya lalu sampaikan pendapatmu minggu depan?
+id,Medium,Rencana liburan,Kapan kamu bisa berangkat bulan depan? Kabari kami kalau sempat.
+id,Medium,Perpanjangan waktu,Tenggat hari ini dibatalkan. Silakan kirim laporan Jumat depan.
+id,Medium,Katalog produk,Mohon pilih tiga barang untuk dipajang saat pameran dua minggu lagi.
+id,Low,Bukti transfer,Uang sudah masuk ke rekening kami. Tidak perlu konfirmasi lagi.
+id,Low,Penawaran khusus,Hanya hari ini beli satu gratis satu untuk semua jenis kopi.
+id,Low,Kabar komunitas,Berikut rangkuman kegiatan warga selama bulan lalu.
+id,Low,Perbaikan selesai,Layanan air kembali normal sejak tadi pagi.
+id,Low,Undangan lama,Abaikan pesan mendesak sebelumnya karena rapat sore ini dibatalkan.
+mixed,High,Final check,Tolong approve invoice ini before 5 pm today atau pengiriman batal.
+mixed,High,Replacement needed,Kasir sedang sakit. Can you reply sekarang? Shift mulai sepuluh menit lagi.
+mixed,High,Booking update,Please confirm jumlah kamar dalam 30 menit supaya reservasi aman.
+mixed,High,Wrong address,Segera call kurirnya. The package is going to the wrong building.
+mixed,High,Missing signature,Tolong sign dokumen sebelum midnight tonight agar kontrak berlaku.
+mixed,Medium,Planning meeting,Please pilih jam yang cocok untuk diskusi next week.
+mixed,Medium,Draft katalog,Tolong review halaman terakhir dan kirim feedback kalau sempat.
+mixed,Medium,Survey pelanggan,Please isi formulir ini dalam dua minggu ke depan.
+mixed,Medium,New deadline,Tidak perlu submit hari ini. Send the update next Monday.
+mixed,Medium,Budget request,Bisa share perkiraan biaya untuk event bulan depan?
+mixed,Low,Weekend promo,Diskon 50 persen ends tonight khusus pelanggan baru.
+mixed,Low,Order delivered,Paketmu sudah sampai. No action required.
+mixed,Low,Community news,Ini foto dan highlights dari festival kemarin.
+mixed,Low,False alarm,Abaikan warning tadi. Everything is working again.
+mixed,Low,Weekly digest,Baca pilihan artikel terbaru dari tim editorial kami.

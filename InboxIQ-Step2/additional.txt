@@ -1,0 +1,93 @@
+[High]
+Segera balas pesan ini agar pesanan tidak otomatis dibatalkan.
+Batas akhir pelunasan hari ini pukul 16.00. Mohon bayar sekarang.
+Kode akses kedaluwarsa dalam lima menit. Gunakan segera.
+Harap konfirmasi kehadiran hari ini atau tiket akan dialihkan.
+Laporan harus diterima sebelum jam makan siang ini.
+Tolong kirim bukti pemesanan sekarang. Petugas sedang menunggu.
+Lengkapi formulir malam ini sebelum pendaftaran ditutup.
+Rapat dimajukan dan dimulai lima belas menit lagi. Segera bergabung.
+Tolong segera periksa kesalahan harga sebelum toko dibuka pagi ini.
+Persetujuan Anda dibutuhkan hari ini agar pengajuan tidak ditolak.
+Jadwal keberangkatan berubah. Harap datang ke terminal sekarang juga.
+Mohon tanda tangani kontrak paling lambat pukul tiga sore ini.
+Kirim data pengganti dalam dua jam untuk menghindari denda.
+Selesaikan verifikasi sebelum tengah malam atau akun dinonaktifkan.
+Mendesak. Kami tidak dapat melanjutkan tanpa keputusan Anda saat ini.
+Pelanggan sedang menunggu jawaban. Silakan hubungi sekarang.
+Hari ini kesempatan terakhir untuk mengaktifkan kembali layanan.
+Tolong hentikan pengiriman sekarang juga karena ada kesalahan alamat.
+Biaya tambahan berlaku jika tagihan belum dibayar malam ini.
+Segera jawab dalam waktu satu jam untuk mempertahankan jadwal.
+Deadline hari ini. Please submit sebelum pukul 12.
+Urgent request dari klien. Mohon reply segera.
+Please join sekarang karena semua sudah menunggu.
+Tolong confirm booking by noon today atau tiket hilang.
+Perlu approval sekarang untuk release barang.
+Last call untuk peserta. Check in dalam 15 menit.
+Kirim hasilnya ASAP supaya tidak kena late fee hari ini.
+Please fix jumlah barang before the deadline malam ini.
+Driver sudah sampai. Please respond immediately.
+Your payment is overdue dan harus dilunasi hari ini.
+[Medium]
+Tolong kirim rancangan awal untuk dibahas minggu depan.
+Kalau ada waktu mohon periksa isi dokumen ini.
+Silakan pilih jadwal wawancara untuk pekan depan.
+Mohon lengkapi informasi alamat dalam waktu tujuh hari.
+Berikan pendapat Anda tentang kemasan baru saat sempat.
+Bisa bantu siapkan daftar pembelian untuk bulan depan?
+Harap konfirmasi rencana perjalanan paling lambat Senin depan.
+Mohon isi survei kepuasan dalam dua minggu.
+Kami menunggu tanggapan Anda mengenai usulan kerja sama.
+Kirimkan foto terbaru sebelum pertemuan pekan depan.
+Tolong kabari kami mengenai pilihan menu saat sudah memutuskan.
+Silakan tinjau laporan dan catat masukan untuk rapat berikutnya.
+Batas akhir diundur. Tidak perlu dikirim hari ini karena masih ada satu minggu.
+Kapan Anda bisa hadir untuk membahas penawaran kami?
+Mohon periksa anggaran untuk kegiatan bulan depan dan beri komentar.
+Kami butuh bantuan menyusun agenda dalam beberapa hari mendatang.
+Bisa tolong kirim salinan kuitansi jika sudah sempat?
+Pilih salah satu dari dua pilihan tersebut sebelum Jumat depan.
+Mohon siapkan materi pelatihan untuk karyawan baru bulan depan.
+Kami ingin tahu apakah Anda bersedia mengikuti jadwal baru.
+Please review dokumen ini untuk rapat minggu depan.
+Tolong isi feedback form within two weeks.
+Bisa share jadwal kosong untuk next month?
+Mohon reply dengan pilihan warna kalau ada waktu.
+Kirim draft minggu depan saja. No rush.
+Deadline diperpanjang sampai next Friday. Please update proposalnya.
+Tolong cek file dan beri feedback sebelum next meeting.
+Can you send daftar tamu dalam beberapa hari?
+Silakan pilih time slot untuk interview pekan depan.
+Please prepare bahan diskusi untuk meeting bulan depan.
+[Low]
+Terima kasih. Pesanan Anda sudah kami terima dan sedang diproses.
+Pembayaran berhasil dicatat. Tidak ada tindakan lebih lanjut yang diperlukan.
+Selamat menikmati diskon khusus pengguna baru hanya hari ini.
+Baca berita terbaru dan cerita pilihan dari redaksi.
+Berikut foto dokumentasi acara minggu lalu untuk kenang-kenangan.
+Pengumuman ini hanya untuk informasi dan tidak perlu dibalas.
+Dapatkan potongan harga hingga 70 persen selama akhir pekan.
+Pembaruan sistem telah selesai dan semua layanan kembali normal.
+Abaikan pengingat sebelumnya. Dokumen sudah lengkap.
+Rapat hari ini dibatalkan dan tidak ada jadwal pengganti.
+Ini tanda terima elektronik untuk pembelian Anda kemarin.
+Voucher gratis ongkir berlaku sampai malam ini untuk pembelian pertama.
+Paket sudah diterima oleh petugas keamanan gedung.
+Berikut rangkuman berita bisnis selama sepekan terakhir.
+Data Anda berhasil diperbarui. Tidak perlu melakukan apa pun.
+Rekaman acara tersedia bagi Anda yang tertarik menonton ulang.
+Terima kasih atas partisipasi Anda di kegiatan kemarin.
+Pesan sebelumnya terkirim otomatis karena kesalahan sistem. Mohon abaikan.
+Promo terbatas beli dua gratis satu sampai persediaan habis.
+Laporan bulanan sudah tersedia sebagai bahan referensi.
+Flash sale malam ini. Get free shipping untuk semua produk.
+Terima kasih atas pesananmu. Payment received successfully.
+Monthly newsletter berisi kabar terbaru dan tips untuk Anda.
+Masalah sudah selesai. No action needed.
+Abaikan reminder sebelumnya. Your payment is complete.
+Diskon spesial hari ini only for new members.
+FYI berikut meeting notes dari diskusi kemarin.
+Order sudah dikirim. Ini salinan receipt Anda.
+Weekly update berisi artikel dan video terbaru.
+Maintenance selesai dan layanan sudah back to normal.
