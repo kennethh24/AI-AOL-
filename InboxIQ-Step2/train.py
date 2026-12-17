@@ -74,7 +74,7 @@ def evaluate(model, test):
 if __name__ == '__main__':
     trainset = dataset('training.txt') + dataset('additional.txt')
 
-    with (ROOT / 'BINUSIAN-50-Labeled.csv').open(
+    with (ROOT / 'InboxIQ-Batch4.csv').open(
         encoding='utf-8-sig', newline=''
     ) as file:
         reader = csv.DictReader(file)
